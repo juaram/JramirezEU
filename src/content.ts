@@ -268,7 +268,7 @@ export const projects: Project[] = [
     href: "https://twinbrosburger.com/test/",
   },
     {
-    id: "fisiobook",
+    id: "citabook",
     index: "07",
     title: "Mis citaciones",
     kicker: "Web de reservas de citas",
@@ -283,15 +283,15 @@ export const projects: Project[] = [
     note: "",
     images: [
       {
-        src: "/imagenes/fisiobook.jpg",
-        alt: "Portada de Fisiobook",
+        src: "/imagenes/citabook.jpg",
+        alt: "Portada de Cita!book",
       },
       {
-        src: "/imagenes/fisiobook_01.jpg",
+        src: "/imagenes/citabook_01.jpg",
         alt: "Calendario de citas",
       },
     ],
-    href: "https://jramirez.eu/fisiobook",
+    href: "https://jramirez.eu/citabook",
   },
 ];
 
